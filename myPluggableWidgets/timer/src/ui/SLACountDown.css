@@ -1,0 +1,19 @@
+/*
+Place your custom CSS here
+*/
+.text-normal {
+    color: black;
+}
+
+.text-warning {
+    color: rgb(255 148 5);
+}
+
+.text-breached {
+    color: red;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0.4; }
+}

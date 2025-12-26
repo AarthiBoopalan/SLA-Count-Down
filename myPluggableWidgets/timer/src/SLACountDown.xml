@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="mendix.slacountdown.SLACountDown" pluginWidget="true" needsEntityContext="true" offlineCapable="true"
+        supportedPlatform="Web"
+        xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>SLACountDown</name>
+    <description>Calculate a time difference in seconds</description>
+    <icon/>
+    <properties>
+        <propertyGroup caption="General">
+            <property key="submittedDate" type="attribute" required="false">
+                <caption>Date</caption>
+                <description>Select a DateTime attribute</description>
+                <attributeTypes>
+                    <attributeType name="DateTime"/>
+                </attributeTypes>
+            </property>
+            <property key="isMinuteEnabled" type="boolean" defaultValue="false">
+                <caption>Enable Minute</caption>
+                <description>If you set this as true then you can see  remaining time in dd:MM</description>
+            </property>
+            <property key="isSecondsEnabled" type="boolean" defaultValue="false">
+                <caption>Enable Seconds</caption>
+                <description>If you set this as true then you can see  remaining time in dd:MM:ss</description>
+            </property>
+            <property key="warningThreshold" type="integer" defaultValue="1">
+                <caption>Warning Threshold</caption>
+                <description>Enter value in seconds. From this threshold time warning will be displayed</description>
+            </property>
+            <property key="breachMessage" type="string">
+                <caption>Breach Message</caption>
+                <description>Enter message that needs to be displayed next to timer once the SLA is breached</description>
+            </property>
+            <property key="warningMessage" type="string">
+                <caption>Warning Message</caption>
+                <description>Enter message that needs to be displayed next to timer once the SLA is in warning threshold</description>
+            </property>
+            <property key="normalMessage" type="string">
+                <caption>Normal Message</caption>
+                <description>Enter message that needs to be displayed next to timer once the SLA is in normal threshold</description>
+            </property>
+        </propertyGroup>
+    </properties>
+</widget>
