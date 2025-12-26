@@ -3,7 +3,7 @@ import { EditableValue } from "mendix";
 
 import "./ui/SLACountDown.css";
 
-export interface TimerContainerProps {
+export interface SLACountDownContainerProps {
     submittedDate?: EditableValue<Date>;
     isMinuteEnabled?: boolean;
     isSecondsEnabled?: boolean;
@@ -13,7 +13,7 @@ export interface TimerContainerProps {
     normalMessage?: string;
 }
 
-export function Timer(props: TimerContainerProps): ReactElement {
+export function SLACountDown(props: SLACountDownContainerProps): ReactElement {
     const [remaining, setRemaining] = useState("00:00:00");
     const [textColor, setTextColor] = useState<"normal" | "warning" | "breached">("normal");
     const [message, setmessage] = useState("");
@@ -78,7 +78,7 @@ export function Timer(props: TimerContainerProps): ReactElement {
     props.normalMessage,
     props.warningMessage]);
 
-    return (<div className={`timer text-${textColor}`}>
+    return (<div className={`slacountdown text-${textColor}`}>
         {remaining} - {message}
     </div>);
 }
